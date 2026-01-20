@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aromas · Built Different</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0d0d0d;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1100px; margin: auto; padding: 60px 20px; }/* Hero */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.hero span { color: #7cffb2; }
+.hero p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+.btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 14px 34px;
+  border-radius: 40px;
+  background: #ffffff;
+  color: #0d0d0d;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.btn:hover { transform: scale(1.05); }
+
+/* Sections */
+section { margin-top: 100px; }
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+.muted { opacity: 0.7; max-width: 700px; }
+
+/* Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+.card {
+  padding: 30px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #141414, #0a0a0a);
+  border: 1px solid #1f1f1f;
+}
+.card h3 { margin-bottom: 10px; }
+.card p { opacity: 0.7; }
+
+/* Footer */
+footer {
+  text-align: center;
+  margin: 120px 0 40px;
+  opacity: 0.5;
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body>  <div class="hero">
+    <div class="container">
+      <h1>aromas.<br><span>Built Different</span>.</h1>
+      <p>By Arsh Sayyed · No noise. No cringe. Just clean Gen‑Z energy.</p>
+      <a href="#about" class="btn">Let’s Go</a>
+    </div>
+  </div>  <section id="about" class="container">
+    <h2>About</h2>
+    <p class="muted">
+      aromas is a Gen‑Z driven brand by <strong>Arsh Sayyed</strong>. We build digital experiences that feel premium, modern, and unapologetically bold.
+      If it looks mid, we don’t ship it.
+    </p>
+  </section>  <section class="container">
+    <h2>What We Do</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>⚡ Digital Presence</h3>
+        <p>Websites that actually hit different.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Brand Identity</h3>
+        <p>Clean visuals. Strong vibe. Zero clutter.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Growth Mindset</h3>
+        <p>Built to scale, not just to look good.</p>
+      </div>
+    </div>
+  </section>  <section class="container">
+    <h2>Let’s Connect</h2>
+    <p class="muted">Hit me up on Instagram or WhatsApp — let’s build something iconic.</p>
+    <a href="https://instagram.com/arshhh__95__" class="btn" target="_blank">Instagram</a>
+    <br><br>
+    <a href="https://wa.me/919920983977" class="btn" target="_blank">WhatsApp</a>
+  </section>  <footer>
+    © 2026 · aromas · Arsh Sayyed
+  </footer></body>
+</html>
